@@ -1,0 +1,5 @@
+![[waffle001_CA20260108/images/waffle001_r204_g_0.png]]
+![[waffle001_CA20260108/images/waffle001_r204_g_1.png]]
+![[waffle001_CA20260108/images/waffle001_r204_g_2.png]]
+![[waffle001_CA20260108/images/waffle001_r204_g_3.png]]
+![[waffle001_CA20260108/images/waffle001_r204_g_4.png]]
